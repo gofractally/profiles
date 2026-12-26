@@ -29,3 +29,17 @@ node "$PSIDE_SDK/pside.mjs" verify ../profiles-build
 * [App Store listing](appstore/listing.md)
 
 Make changes and run the tests in this repository. A platform release selects a reviewed commit and package digest independently of the latest development branch.
+
+## Psibase workspace
+
+This repository owns the app sources and tests. Psibase pins a checkout at
+`packages/user/Profiles/app`. Edit shared files here and update the pin
+after testing. The `platform/` directory holds workspace-specific entry points,
+tests and implementation files that depend on the host version or layout.
+Paths in those files are relative to their locations in `packages/user/Profiles`.
+
+Both runners use the same browser cases. Vitest applies `tests/pside.json` for host mocks. The workspace prepares profile and permission queries against the active plugin schema.
+
+Run `yarn build` and `yarn test` from
+`packages/user/Profiles/ui` in a configured Psibase checkout to check the
+workspace integration. Use PsiDE’s Tests panel for the standalone project.

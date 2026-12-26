@@ -8,7 +8,6 @@ import type { Live } from "./hooks";
 
 import { lib, pictures } from "../../tests/host";
 type State = typeof lib.state;
-type LiveItem = Parameters<(typeof lib.opened)[number]["onItem"]>[0];
 import { hooks } from "./hooks-live";
 import { watchDecisions, watchMine, watchRequest } from "./plugin-live";
 
