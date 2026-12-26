@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "interfaces": {
+    "accounts": {
+      "sha256": "fb6792a9f45e35316fc6e475f5d70a78b3ecbc6d8305abb24d1e0a62a51f0f97",
+      "methods": [
+        "exists"
+      ]
+    },
+    "sites": {
+      "sha256": "9653b7b29b55ce46c23f93a421f2f0219a124977a47f0cd404eb3eef0b4c716f",
+      "methods": [
+        "getProps",
+        "remove",
+        "storeSys"
+      ]
+    }
+  },
+  "libraries": {}
+}

@@ -1,0 +1,8 @@
+{
+  "account": "profiles",
+  "site": {
+    "content-policy": "default-src 'self';script-src 'self';style-src 'self' 'unsafe-inline';img-src 'self' data: blob: branding.{{root}};font-src 'self';connect-src 'self';frame-src supervisor.{{root}} vault.{{root}};frame-ancestors 'self' home.{{root}};base-uri 'none';form-action 'self';object-src 'none';",
+    "single-page": false
+  },
+  "dependencies": {}
+}

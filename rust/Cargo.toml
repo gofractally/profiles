@@ -1,0 +1,26 @@
+# Native client tests only. PsiDE builds these units through pside.json.
+[workspace]
+resolver = "2"
+members = ["profiles-core", "profiles-client-api", "profiles-client-plugin", "profiles-cli-view"]
+
+[workspace.package]
+version = "0.29.0"
+edition = "2021"
+rust-version = "1.64"
+publish = false
+
+[workspace.dependencies]
+# The pinned Psibase SDK checkout is a sibling of the Profiles repository.
+psio = { path = "../../psibase/external/psio/rust/psio" }
+psibase = { path = "../../psibase/rust/psibase", version = "0.29.0" }
+psibase_client_plugin = { path = "../../psibase/rust/psibase_client_plugin" }
+serde_json = { version = "1.0.120", features = ["preserve_order"] }
+
+serde = { version = "1.0.208", features = ["derive"] }
+
+[profile.release]
+codegen-units = 1
+opt-level = "s"
+debug = false
+strip = true
+lto = true
