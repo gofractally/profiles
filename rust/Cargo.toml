@@ -1,4 +1,4 @@
-# Native client tests only. PsiDE builds these units through pside.json.
+# This workspace supplies native test paths. PsiDE resolves prepared crates by name.
 [workspace]
 resolver = "2"
 members = ["profiles-core", "profiles-client-api", "profiles-client-plugin", "profiles-cli-view"]
@@ -10,6 +10,7 @@ rust-version = "1.64"
 publish = false
 
 [workspace.dependencies]
+event-wire = { path = "../../psibase/packages/user/EventWire", version = "0.29.0" }
 # The pinned Psibase SDK checkout is a sibling of the Profiles repository.
 psio = { path = "../../psibase/external/psio/rust/psio" }
 psibase = { path = "../../psibase/rust/psibase", version = "0.29.0" }

@@ -17,6 +17,6 @@ psibase_client_plugin = { workspace = true }
 profiles-client-api = { path = "../profiles-client-api", version = "0.29.0" }
 profiles-core = { path = "../profiles-core", version = "0.29.0" }
 # The body of an event as a subscriber is sent it.
-event-wire = { path = "../../../psibase/packages/user/EventWire", version = "0.29.0" }
+event-wire.workspace = true
 serde.workspace = true
 serde_json.workspace = true

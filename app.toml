@@ -1,0 +1,20 @@
+account = "profiles"
+
+[service]
+source = "rust/profiles"
+
+[query]
+source = "rust/r-profiles"
+
+[plugin]
+source = "rust/profiles-client-plugin"
+
+[cli]
+source = "rust/profiles-cli-view"
+
+[pages]
+source = "site"
+entry = "ui/src/main.tsx"
+
+[pages.policy]
+img-src = "'self' data: blob: branding.{{root}}"
