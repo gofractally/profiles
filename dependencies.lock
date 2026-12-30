@@ -2,7 +2,7 @@
   "format": 1,
   "interfaces": {
     "accounts": {
-      "sha256": "fb6792a9f45e35316fc6e475f5d70a78b3ecbc6d8305abb24d1e0a62a51f0f97",
+      "sha256": "e15e29bf370f7481f26d4d4de3352febd978ddda6e6f881264689e8ab7f4bbcc",
       "methods": [
         "exists"
       ]
@@ -16,5 +16,23 @@
       ]
     }
   },
-  "libraries": {}
+  "libraries": {},
+  "packages": {
+    "deps/accounts": {
+      "publisher": "accounts",
+      "handle": "bafybeidripnnmkgpfuoexfr7fhojufs5ffiztgpnivhdqbn64v2iyddise",
+      "revision": "88928fd7378b36b326af0baea4b7dd5c949ed385",
+      "locations": [
+        "https://github.com/gofractally/accounts/tree/88928fd7378b36b326af0baea4b7dd5c949ed385/deps/accounts"
+      ]
+    },
+    "deps/sites": {
+      "publisher": "sites",
+      "handle": "bafybeih67fespmlza6ateqxokifevngpe752z4xahrqjkykwi7fvp7wkxi",
+      "revision": "cd70bc1b53f18698d7d786fffcf5058c7f6a9f29",
+      "locations": [
+        "https://github.com/gofractally/psinet/tree/cd70bc1b53f18698d7d786fffcf5058c7f6a9f29/deps/sites"
+      ]
+    }
+  }
 }

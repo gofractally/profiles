@@ -16,5 +16,7 @@ psibase_macros = "*"
 profiles-core = { path = "../profiles-core" }
 async_graphql = "*"
 serde = "*"
-serde_json = "*"
 psibase_user_workspace_hack = "*"
+
+[dev-dependencies]
+serde_json = "*"
