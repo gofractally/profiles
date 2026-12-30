@@ -1,1 +1,0 @@
-{ permissions { app since } declined { app since } requests { id app origin account why askedAt } }

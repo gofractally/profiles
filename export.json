@@ -1,0 +1,16 @@
+{
+  "source": "668059d9e45cbe7c14cc4a3c9cac9aec1f732f36",
+  "packages": {
+    "deps/profiles": "bafybeia6ldvkyxwcrmthrb4d6cbcbivlm2hbclhxg5rfpr54vnxt2aledq",
+    "libraries/profiles": "bafybeigsvrjxa3hkwmnxir3sefhczhs5mdhk7oaaehw3hnkqos2tg6ru6q",
+    "libraries/profiles-core": "bafybeihzfqrwps276wmidiwntsccrooyu5s4727fpr3qjwmp7abvkxxgiu"
+  },
+  "contracts": {
+    "profiles": {
+      "origin": "https://github.com/gofractally/profiles.git",
+      "commit": "668059d9e45cbe7c14cc4a3c9cac9aec1f732f36",
+      "tree": "4aadb0d9c7066c76b11cf470531034c323bfae88",
+      "lockSha256": "6a100fc2343a653580c7ea504a8b2d9fac184cacae1e48d0dfba202fb1002729"
+    }
+  }
+}
