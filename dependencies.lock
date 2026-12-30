@@ -33,6 +33,14 @@
       "locations": [
         "https://github.com/gofractally/psinet/tree/cd70bc1b53f18698d7d786fffcf5058c7f6a9f29/deps/sites"
       ]
+    },
+    "ui/psio": {
+      "publisher": "profiles",
+      "handle": "bafybeie6fb4unhzyw6g7nsvmsqjt7fcrhoadxchwq4v56y6zxj76ojnycm",
+      "revision": "f7b9ca3ed86af7687300fc0f45f2d1e2b7309e79",
+      "locations": [
+        "https://github.com/gofractally/profiles/tree/f7b9ca3ed86af7687300fc0f45f2d1e2b7309e79/ui/psio"
+      ]
     }
   }
 }
